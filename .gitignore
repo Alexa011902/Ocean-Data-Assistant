@@ -1,0 +1,14 @@
+
+# Protect API keys and secrets
+.streamlit/secrets.toml
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
