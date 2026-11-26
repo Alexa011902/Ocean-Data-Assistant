@@ -76,7 +76,7 @@ st.header("📊 Ocean Dataset")
 
 st.dataframe(
     filtered_data,
-    use_container_width=True
+    width="stretch"
 )
 
 # -----------------------------------------
@@ -204,34 +204,31 @@ if st.button("Ask AI"):
             dataset_context = filtered_data.to_string(index=False)
 
             prompt = f"""
-            You are Ocean Data Assistant, an educational AI assistant.
+You are Ocean Data Assistant, an educational AI assistant.
 
-            Use the following simulated ocean dataset to answer
-            the user's question.
+Use the following simulated ocean dataset to answer
+the user's question.
 
-            Selected year range: {selected_years[0]} to {selected_years[1]}
+Selected year range: {selected_years[0]} to {selected_years[1]}
 
-            Dataset:
-            {dataset_context}
+Dataset:
+{dataset_context}
 
-            Instructions:
-            - Only make claims supported by the provided dataset.
-            - Explain results in simple, student-friendly language.
-            - Clearly identify this as simulated sample data.
-            - Do not present it as real-world ocean measurements.
-            - If the dataset cannot answer the question, explain why.
-            - Show calculations when they help explain an answer.
-            - Only use the years included in the selected dataset.
+Instructions:
+- Only make claims supported by the provided dataset.
+- Explain results in simple, student-friendly language.
+- Clearly identify this as simulated sample data.
+- Do not present it as real-world ocean measurements.
+- If the dataset cannot answer the question, explain why.
+- Show calculations when they help explain an answer.
+- Only use the years included in the selected dataset.
 
-            User question: {question}
-            """
+User question: {question}
+"""
 
-            with st.spinner(
-                "Ocean Data Assistant is thinking..."
-            ):
-
+            with st.spinner("Ocean Data Assistant is thinking..."):
                 response = client.models.generate_content(
-                    model="gemini-3.8-flash",
+                    model="gemini-3.5-flash-lite",
                     contents=prompt
                 )
 
@@ -260,7 +257,10 @@ if st.button("Ask AI"):
                     "request limit. Please wait and try again later."
                 )
 
-            elif "API_KEY_INVALID" in error_message or "API KEY NOT VALID" in error_message:
+            elif (
+                "API_KEY_INVALID" in error_message
+                or "API KEY NOT VALID" in error_message
+            ):
                 st.error(
                     "The Gemini API key was not accepted. "
                     "Please check your private API key configuration."
@@ -277,3 +277,7 @@ if st.button("Ask AI"):
                     "Something went wrong while contacting the AI assistant. "
                     "Please try again."
                 )
+
+            # TEMPORARY DIAGNOSTIC:
+            # Shows the actual error so we can troubleshoot.
+           
