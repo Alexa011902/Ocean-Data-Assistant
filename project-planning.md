@@ -41,7 +41,7 @@ The application is built with Streamlit. The main Python application loads the d
 - Pandas
 - Matplotlib
 - Google Gen AI SDK
-- Gemini 3.5 Flash
+- Gemini 3.5 Flash Lite
 - Git and GitHub
 
 ## 7. Development Timeline
