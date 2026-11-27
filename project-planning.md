@@ -17,18 +17,18 @@ Ocean-related data can be difficult for users to explore and understand without 
 ## 3. Functional Requirements
 
 - Load the project’s ocean dataset.
-- Display summary metrics.
-- Display an ocean temperature visualization.
+- Display summary metrics for ocean temperature, sea level, and plastic waste.
+- Display visualizations for ocean temperature, sea level, and plastic waste over time.
 - Accept user questions about the dataset.
-- Display AI-generated responses.
+- Display AI-generated responses based on the dataset.
 - Identify the dataset as simulated.
 
 ## 4. System Features
 
-- **Data dashboard:** Displays summary information from the dataset.
-- **Data visualization:** Presents ocean temperature information over time.
-- **AI assistant:** Responds to user questions about the dataset.
-- **Data context:** Makes clear that the dataset is simulated.
+- **Data dashboard:** Displays summary information about ocean temperature, sea level, and plastic waste.
+- **Data visualization:** Presents ocean temperature, sea level, and plastic waste trends over time.
+- **AI assistant:** Responds to user questions using information from the selected dataset.
+- **Data context:** Makes clear that the dataset is simulated and does not represent real-world ocean measurements.
 
 ## 5. Software Design
 
