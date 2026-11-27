@@ -2,8 +2,6 @@
 
 # AI Usage Log — Ocean Data Assistant
 
-**Note:** The prompts and AI responses below are summarized from the development process, not verbatim transcripts.
-
 ## Interaction 1 — Project planning
 
 - **Prompt summary:** Help plan an AI-assisted ocean data application for the project.
