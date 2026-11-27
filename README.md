@@ -101,6 +101,12 @@ The project was developed for COSC 4272 as an example of using AI-assisted softw
 
 ![Screenshot 6: AI Assistant Response](screenshots/06-ai-response.png)
 
+## Future Enhancements
+
+- Add more ocean-related data and visualizations.
+- Allow users to filter the displayed data by year.
+- Improve the AI assistant’s ability to explain trends in the dataset.
+
 ## Project Structure
 
 ```text
